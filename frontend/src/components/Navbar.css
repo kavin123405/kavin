@@ -1,0 +1,10 @@
+.navbar{
+    display:flex;
+    justify-content: space-around;
+    background-color: deeppink;
+    font-size: xx-large;
+    font-family: 'Times New Roman', Times, serif;
+}
+.navbar a:hover{
+    color: blue;
+}
